@@ -1,4 +1,5 @@
 powder - 1.5
 oil - 1.25
 masala - 1.75
-ashok - 4
+ashok - 3
+ram - 4
